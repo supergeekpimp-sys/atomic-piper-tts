@@ -1,0 +1,8 @@
+{
+  "voice": "David",
+  "rate": 200,
+  "voice_piper": "en_GB-cori-high",
+  "engines": ["atomic", "strata", "hermes"],
+  "strata": { "voice_piper": "en_US-amy-medium" },
+  "hermes": { "voice_piper": "en_US-libritts_r-medium" }
+}

@@ -1,0 +1,11 @@
+# Downloaded voice files - fetch via setup_check.py or directly from
+# Hugging Face (rhasspy/piper-voices). See LICENSES.txt for attribution.
+voices/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local runtime config (template: atomic_tts.json.example; setup_check.py
+# can create one automatically when it installs/configures Piper).
+atomic_tts.json

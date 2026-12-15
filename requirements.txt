@@ -1,0 +1,3 @@
+# Optional: only needed for the pyttsx3/SAPI fallback.
+# Not required when Piper is configured (piper.exe + a voice in voices\).
+pyttsx3
